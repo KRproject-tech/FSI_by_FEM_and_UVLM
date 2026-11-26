@@ -26,6 +26,22 @@
 __Strong-coupled Fluid-Structure Interaction Analysis (FSI) Using FEM and UVLM to analyze the flapping sheet under the post-flutter [^1][^2][^3]:  
 source code for Matlab (Windows): FSI analysis for the flapping sheet under the post-flutter (This code is validated with MATLAB R2007b or later versions)__
 
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Publications 📑](#publications-)
+- [Directory 💻](#directory-)
+- [Preparation before analysis 🧐](#preparation-before-analysis-)
+- [Parameters ⚙️](#parameters-%EF%B8%8F)
+- [Gallery 📷](#gallery-)
+- [Demonstration movie 🎥](#demonstration-movie-)
+- [Stargazers over time 📈](#stargazers-over-time-)
+- [License](#license)
+- [Contributing](#contributing)
+  - [References](#references)
+
+
 ## Overview
 This is the numerical simulation code for a limit cycle oscillation of a rectangular sheet flapping in a three-dimensional flow. 
 Fluid flow is modeled using the unsteady vortex lattice method (UVLM) [^7]. A flexible sheet is modeled using the finite element method (FEM) with absolute nodal coordinate formulation (ANCF) for the shell element [^6]. This is done to reproduce the deformation of a plate while considering the spanwise deformation and geometrical nonlinearity. Robust FSI analysis under a large mass ratio is achieved by the strong coupling between the fluid solver and the structure solver by introducing the explicit added mass calculation. 
