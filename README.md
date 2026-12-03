@@ -351,8 +351,6 @@ where index in vector shows the node index around a plate element to apply bound
 
 ## Gallery 📷
 
-## Gallery 📷
-
 | **Streamlines around flapping sheets (not streaklines)** | **Flow velocity distributions** |
 | :---: | :---: |
 | ![Velocity_field](https://user-images.githubusercontent.com/114337358/192750314-cb1e90ff-6000-4cc9-8b85-8bcad371dddc.png) | ![image](https://github.com/KRproject-tech/FSI_by_FEM_and_UVLM/assets/114337358/5486ee36-5b76-4134-8f72-8235ccf9a7b3) |
