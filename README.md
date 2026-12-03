@@ -351,20 +351,31 @@ where index in vector shows the node index around a plate element to apply bound
 
 ## Gallery 📷
 
-![Velocity_field](https://user-images.githubusercontent.com/114337358/192750314-cb1e90ff-6000-4cc9-8b85-8bcad371dddc.png)
-__Streamlines around flapping sheets (not streaklines)__
+<table>
+  <tr>
+    <th align="center">Streamlines around flapping sheets (not streaklines)</th>
+    <th align="center">Flow velocity distributions</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://user-images.githubusercontent.com/114337358/192750314-cb1e90ff-6000-4cc9-8b85-8bcad371dddc.png" alt="Velocity_field"></td>
+    <td align="center"><img src="https://github.com/KRproject-tech/FSI_by_FEM_and_UVLM/assets/114337358/5486ee36-5b76-4134-8f72-8235ccf9a7b3" alt="image"></td>
+  </tr>
+  <tr>
+    <th align="center">Wake behind sheets</th>
+    <th align="center">Snapshot of two flapping sheets</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://user-images.githubusercontent.com/114337358/195290706-db1c0575-f07e-4d27-9696-a1ede965fedd.png" alt="displacement"></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/114337358/195290303-25102659-399d-45a3-b99a-e861bdb5a68e.png" alt="snapshot"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>Comparisons of snapshots of a flapping sheet under various U* between numerical results (above) [3] and experimental results (below) [8]</b><br>
+      <img src="https://user-images.githubusercontent.com/114337358/233918767-5ddeca5e-bd84-4662-b5f2-995c8b75cd7e.png" alt="comparison">
+    </td>
+  </tr>
+</table>
 
-![image](https://github.com/KRproject-tech/FSI_by_FEM_and_UVLM/assets/114337358/5486ee36-5b76-4134-8f72-8235ccf9a7b3)
-__Flow velocity distributions__
-
-![displacement](https://user-images.githubusercontent.com/114337358/195290706-db1c0575-f07e-4d27-9696-a1ede965fedd.png)
-__Wake behind sheets__
-
-![snapshot](https://user-images.githubusercontent.com/114337358/195290303-25102659-399d-45a3-b99a-e861bdb5a68e.png)
-__Snapshot of two flapping sheets__
-
-![comparison](https://user-images.githubusercontent.com/114337358/233918767-5ddeca5e-bd84-4662-b5f2-995c8b75cd7e.png)
-__Comparisons of snapshot of a flapping sheet under various $U^*$ between numerical results (above) [^3] and experimental results (below) [^8]__
 
 
 ## Demonstration movie 🎥
